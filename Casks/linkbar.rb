@@ -1,8 +1,8 @@
 cask "linkbar" do
-  version "1.6.0"
-  sha256 "3b16c89eedece5e788dd6270c8d3c5cb095edf9170e2c57986833dd234ea8cfb"
+  version "1.6.1"
+  sha256 "83d2081ce20e06fffd547b853c2b708145e975c4eda3723f77860776e480d9d0"
 
-  url "https://github.com/gowtham0992/link/releases/download/v6.0.0/LinkBar-#{version}.zip"
+  url "https://github.com/gowtham0992/link/releases/download/v6.1.0/LinkBar-#{version}.zip"
   name "LinkBar"
   desc "Link's agent memory, ambient in the menu bar"
   homepage "https://github.com/gowtham0992/link"
