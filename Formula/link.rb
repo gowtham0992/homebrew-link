@@ -1,8 +1,8 @@
 class Link < Formula
   desc "Local Markdown memory for AI agents"
   homepage "https://github.com/gowtham0992/link"
-  url "https://github.com/gowtham0992/link/archive/refs/tags/v6.0.0.tar.gz"
-  sha256 "51bc47ce42d4048d0b32d58cbe90259493268548ddafcbbdab282547edfe9a33"
+  url "https://github.com/gowtham0992/link/archive/refs/tags/v6.1.0.tar.gz"
+  sha256 "f7bca8ba0a5ba6efbdfaa236d5a9d0b8d2f0fb5881f273c1f65791e651850dfd"
   license "MIT"
   head "https://github.com/gowtham0992/link.git", branch: "main"
 
@@ -13,7 +13,7 @@ class Link < Formula
   end
 
   def install
-    libexec.install "link.py", "serve.py", "LINK.md", ".linkignore"
+    libexec.install "link.py", "link_hook.py", "serve.py", "LINK.md", ".linkignore"
     libexec.install "logo.svg"
     libexec.install "logo.png" if File.exist?("logo.png")
 
