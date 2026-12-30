@@ -1,8 +1,8 @@
 class Link < Formula
   desc "Local Markdown memory for AI agents"
   homepage "https://github.com/gowtham0992/link"
-  url "https://github.com/gowtham0992/link/archive/refs/tags/v6.1.0.tar.gz"
-  sha256 "f7bca8ba0a5ba6efbdfaa236d5a9d0b8d2f0fb5881f273c1f65791e651850dfd"
+  url "https://github.com/gowtham0992/link/archive/refs/tags/v7.0.0.tar.gz"
+  sha256 "3135595fd047cc8753b8f0d18e2ad769430cf45ce2034a6460bc2f9830fd1849"
   license "MIT"
   head "https://github.com/gowtham0992/link.git", branch: "main"
 
